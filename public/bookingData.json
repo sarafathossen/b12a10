@@ -1,0 +1,62 @@
+[
+  {
+    "userEmail": "rahim@gmail.com",
+    "serviceId": 1,
+    "bookingDate": "2025-11-10",
+    "price": 120
+  },
+  {
+    "userEmail": "karim@gmail.com",
+    "serviceId": 2,
+    "bookingDate": "2025-11-12",
+    "price": 100
+  },
+  {
+    "userEmail": "sadia@gmail.com",
+    "serviceId": 3,
+    "bookingDate": "2025-11-13",
+    "price": 80
+  },
+  {
+    "userEmail": "aminul@gmail.com",
+    "serviceId": 4,
+    "bookingDate": "2025-11-14",
+    "price": 150
+  },
+  {
+    "userEmail": "jamal@gmail.com",
+    "serviceId": 5,
+    "bookingDate": "2025-11-15",
+    "price": 200
+  },
+  {
+    "userEmail": "nabila@gmail.com",
+    "serviceId": 6,
+    "bookingDate": "2025-11-16",
+    "price": 130
+  },
+  {
+    "userEmail": "hasan@gmail.com",
+    "serviceId": 7,
+    "bookingDate": "2025-11-17",
+    "price": 90
+  },
+  {
+    "userEmail": "farhan@gmail.com",
+    "serviceId": 8,
+    "bookingDate": "2025-11-18",
+    "price": 75
+  },
+  {
+    "userEmail": "rina@gmail.com",
+    "serviceId": 9,
+    "bookingDate": "2025-11-19",
+    "price": 60
+  },
+  {
+    "userEmail": "tanvir@gmail.com",
+    "serviceId": 10,
+    "bookingDate": "2025-11-20",
+    "price": 250
+  }
+]

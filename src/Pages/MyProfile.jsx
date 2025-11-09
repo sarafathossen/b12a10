@@ -1,0 +1,45 @@
+import React, { useContext, useEffect } from 'react';
+import { AuthContext } from '../Provider/AuthProvider';
+import { Link } from 'react-router';
+
+const MyProfile = () => {
+  useEffect(() => {
+    document.title = "My Profile | Visit My Profile";
+  }, []);
+
+  const { user, logOut } = useContext(AuthContext);
+
+  // Format last login time
+  const lastLoginTime = user?.metadata?.lastSignInTime
+    ? new Date(user.metadata.lastSignInTime).toLocaleString()
+    : "Not Available";
+
+  return (
+    <div className="flex flex-col items-center py-10">
+      <h2 className="text-2xl font-bold mb-6">My Profile</h2>
+
+      <img
+        className="h-[200px] w-[200px] rounded-full border shadow-md mb-4 object-cover"
+        src={user?.photoURL || "https://www.flaticon.com/svg/static/icons/svg/666/666201.svg"}
+        alt={user?.displayName || "User"}
+      />
+
+      <h2 className="font-bold text-xl mb-2">{user?.displayName || ""}</h2>
+      <p className="text-gray-500 mb-2">{user?.email}</p>
+
+      {/* Display last login time */}
+      <p className="text-gray-400 mb-4">
+        Last Login: <span className="font-medium">{lastLoginTime}</span>
+      </p>
+
+      <Link
+        to='/auth/update-profile'
+        className="btn btn-outline my-4 w-[150px]"
+      >
+        Update Profile
+      </Link>
+    </div>
+  );
+};
+
+export default MyProfile;
